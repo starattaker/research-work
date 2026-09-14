@@ -98,6 +98,8 @@ def bland_altman_plot(gt: np.ndarray, pred: np.ndarray, title: str, out_path: Pa
 
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
+import utils.transport
+import utils.session
     except ImportError:
         print(f"  matplotlib unavailable, skipping figure {out_path.name}")
         return
